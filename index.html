@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Gift</title>
+    <!-- CSS dan Font -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Audio element for background music. Letakkan lagu di folder assets dengan nama music.mp3 -->
+    <audio id="bg-music" src="assets/music.mp3" loop></audio>
+
+    <div id="app">
+        <!-- Background Layer untuk Balon & Partikel (Scene 3+) -->
+        <div id="bg-layer" class="scene bg-layer"></div>
+
+        <!-- Scene 1: Loading Screen -->
+        <div id="scene1" class="scene active">
+            <div class="terminal-text">
+                <span class="prompt">></span> <span id="loading-text"></span><span class="cursor"></span>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+        </div>
+
+        <!-- Scene 2: Intro Typing Effect -->
+        <div id="scene2" class="scene">
+            <div class="terminal-text">
+                <span class="prompt">></span> <span id="intro-text"></span><span class="cursor"></span>
+            </div>
+        </div>
+
+        <!-- Scene 4: Kue Ulang Tahun CSS -->
+        <div id="scene4" class="scene">
+            <div class="cake">
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+                <div class="tier top"></div>
+                <div class="tier bottom"></div>
+            </div>
+        </div>
+
+        <!-- Scene 5: Teks Utama Neon Glow -->
+        <div id="scene5" class="scene">
+            <div class="neon-text-container">
+                <div class="neon-word">HAPPY</div>
+                <div class="neon-word highlight"><span id="age-display">0</span>th</div>
+                <div class="neon-word">BIRTHDAY</div>
+                <div class="neon-word sub">OUR BEST BUY</div>
+            </div>
+        </div>
+
+        <!-- Scene 6: Pesan Personal (Typing Effect) -->
+        <div id="scene6" class="scene">
+            <div class="message-box" id="message-box">
+                <!-- Teks diinjeksi via JS -->
+            </div>
+        </div>
+
+        <!-- Scene 7: Tombol & Galeri Foto -->
+        <div id="scene7" class="scene">
+            <button id="action-btn" class="action-btn">Click Here</button>
+
+            <div id="gallery" class="gallery-grid" style="display:none;">
+                <!-- Widget Embed Pinterest Asli -->
+                <div class="photo-card" style="width: 236px; height: 380px; padding: 0; background: transparent; border: none; box-shadow: none; cursor: default;">
+                    <iframe src="https://assets.pinterest.com/ext/embed.html?id=1023865296524793926" height="380" width="236" frameborder="0" scrolling="no" style="border-radius: 15px; box-shadow: 0 0 20px rgba(88, 166, 255, 0.4);"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script Logika Animasi -->
+    <script src="script.js"></script>
+</body>
+</html>
